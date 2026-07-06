@@ -172,21 +172,6 @@ EC2-Commands.txt
 
 ---
 
-## ⚠️ Important
-
-Before running this project in your own cloud environment, update all environment-specific values such as:
-
-- AWS credentials
-- S3 bucket names
-- Snowflake account details
-- Database and schema names
-- Airflow connection settings
-- Local file paths
-
-**Never upload passwords, access keys, secret keys, or private credentials to GitHub.**
-
----
-
 ## ✅ Learning Outcomes
 
 Through this project, I practiced:
